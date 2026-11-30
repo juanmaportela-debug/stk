@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  background-color: #050505;
+}
+
+/* Barra de noticias: desplazamiento continuo (misma animación que la app de Base44) */
+@keyframes news-ticker-scroll {
+  0% {
+    transform: translate(0);
+  }
+  to {
+    transform: translate(-50%);
+  }
+}
+
+.news-ticker-track {
+  animation-name: news-ticker-scroll;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.news-ticker-track:hover {
+  animation-play-state: paused;
+}
